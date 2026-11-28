@@ -75,7 +75,7 @@ a:hover {
 
 .header {
     height: 550px;
-    background-image: url(/assets/coffeevisit.jpg);
+    background-image: url(../assets/coffeevisit.jpg);
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
