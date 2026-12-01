@@ -464,7 +464,8 @@ footer {
     font-size: 20px;
 }
 
-@media (max-width: 481px) {
+
+@media (min-width: 320px) and (max-width: 481px) {
         .nav {
         display: flex;
         background-color: #f3ede2;
@@ -522,7 +523,22 @@ footer {
     background-size: cover;
 }
 
-.card-grid2 {
+.header h1 {
+    text-align: center;
+    padding-right: 40px;
+}
+    .gg {
+        margin-bottom: 50px;
+    }
+    
+    .card-grid {
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: row;
+        align-items: center;
+        row-gap: 30px;
+    }
+    .card-grid2 {
         display: flex;
         flex-wrap: wrap;
         flex-direction: row;
@@ -536,22 +552,29 @@ footer {
     }
     .image1 {
     height: 200px;
-    width: 200px;
+    width: 125px;
     object-fit: cover;
     border-top-left-radius: 25px;
     border-bottom-left-radius: 25px;
-    flex-shrink: 0;
     }
     
+    .card2 a {
+        padding-left: 20px;
+        padding-top: 0px;
+    }
+
+
     .card2 h3{
         font-size: 18px;
         padding-left: 10px;
     }
     .card2 p {
-        padding-left: 10px;
+        padding-left: 20px;
         padding-top: 0px;
-        padding-right: 0px;
+        padding-right: 20px;
+        padding-left: 10px;
     }
+
     .section1 {
         height: auto;
     }
@@ -627,8 +650,8 @@ footer {
 }
 
 .reviews-card {
-    height: 230px;
-    width: 350px;
+    height: 250px;
+    width: 280px;
     background-color: #f8f9fa;
     border: 2px solid #2b1d0c;
     border-radius: 20px;

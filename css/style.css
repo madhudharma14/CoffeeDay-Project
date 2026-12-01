@@ -505,7 +505,8 @@ footer {
     color: white;
 }
 
-@media (max-width: 481px) {
+
+@media (min-width: 320px) and (max-width: 481px) {
         .nav {
         display: flex;
         background-color: #f3ede2;
@@ -573,16 +574,21 @@ footer {
     }
     .image1 {
     height: 200px;
-    width: 200px;
+    width: 125px;
     object-fit: cover;
     border-top-left-radius: 25px;
     border-bottom-left-radius: 25px;
-    flex-shrink: 0;
     }
     
+    .card2 a {
+        padding-left: 20px;
+        padding-top: 30px;
+    }
+
+
     .card2 h3{
         font-size: 18px;
-        padding-left: 30px;
+        padding-left: 20px;
     }
     .card2 p {
         padding-left: 20px;

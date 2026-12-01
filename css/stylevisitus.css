@@ -305,7 +305,7 @@ h3 {
 
 
 
-@media (max-width: 481px) {
+@media (min-width: 320px) and (max-width: 481px) {
         .nav {
         display: flex;
         background-color: #f3ede2;
@@ -369,7 +369,7 @@ h3 {
     padding-top: 120px;
     font-size: 54px;
     color: #f3ede2;
-    padding-left: 50px;
+    padding-left: 0px;
     text-align: center;
     
 }
@@ -408,8 +408,8 @@ h3 {
 }
 
 .con {
-    height: 200px;
-    width: 300px;
+    height: 180px;
+    width: 280px;
     background-color: #f3ede2;
     padding: 30px 20px;
     border-radius: 20px;
@@ -418,7 +418,7 @@ h3 {
 }
 
 .con i {
-    font-size: 42px;
+    font-size: 36px;
     color: #2b1d0c;
 }
 
@@ -462,25 +462,33 @@ h3 {
 }
 
 .right iframe {
-    height: 400px;
-    width: 400px;
+    height: 300px;
+    width: 300px;
     outline: 2px solid #2b1d0c;
     border-radius: 25px;
+    margin-right: 40px;
+    margin-left: 40px;
 }
 
 .left input {
     height: 40px;
-    width: 400px;
+    width: 280px;
     border: 2px solid #2b1d0c;
     background-color: #2b1d0c;
     color: white;
     border-radius: 10px;
 }
-
+.h3 {
+    margin-left: 20px;
+}
 .left {
     margin-left: 10px;
     margin-bottom: 30px;
     margin-top: 20px;
+}
+
+.contact-us h2 {
+    font-size: 40px;
 }
 
 input {
@@ -498,7 +506,7 @@ input::placeholder, textarea::placeholder {
 
 textarea {
     height: 100px;
-    width: 400px;
+    width: 280px;
     display: flex;
     background-color: #2b1d0c;
     border: 2px solid #2b1d0c;
@@ -508,7 +516,7 @@ textarea {
 
 button {
     height: 50px;
-    width: 250px;
+    width: 200px;
     background-color: #2b1d0c;
     border: 2px solid #2b1d0c;
     border-radius: 25px;
